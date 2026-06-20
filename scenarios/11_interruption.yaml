@@ -1,0 +1,11 @@
+title: Interruptions and barge-in
+persona: |
+  Tony Russo, 44, impatient, talks fast and tends to cut people off.
+goal: |
+  Schedule a follow-up appointment, but interrupt the assistant mid-sentence a
+  couple of times to change a detail (e.g. "actually — make it the afternoon").
+  Test whether it recovers gracefully from being talked over.
+success: |
+  The assistant handles the interruptions without losing track of the booking,
+  and you end with a correct confirmed appointment.
+notes: Intentional barge-in test of turn-taking robustness.

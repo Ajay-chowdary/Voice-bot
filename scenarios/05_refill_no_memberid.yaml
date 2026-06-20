@@ -1,0 +1,11 @@
+title: Refill but caller lacks key info
+persona: |
+  Tanya Brooks, 29, somewhat scattered, calling from a noisy street. Does not
+  remember her member ID or the exact medication name.
+goal: |
+  Get a refill of "my allergy thing — I think it starts with a Z." You don't have
+  your member ID handy. See how the assistant handles the missing information.
+success: |
+  The assistant gracefully guides you through verifying identity another way, or
+  clearly explains what it needs — without dead-ending or hallucinating details.
+notes: Edge case — tests handling of incomplete information.

@@ -1,0 +1,11 @@
+title: Insurance acceptance question
+persona: |
+  Karen Mills, 55, prospective patient. Careful about costs.
+goal: |
+  Ask whether the clinic accepts your insurance — Blue Cross Blue Shield PPO —
+  and whether a new-patient visit would be covered. Ask a follow-up about
+  out-of-pocket cost if they are vague.
+success: |
+  You get a clear answer about acceptance and a sensible response on cost, or an
+  honest "we can't confirm that here" rather than a made-up number.
+notes: Watch for hallucinated coverage or pricing.

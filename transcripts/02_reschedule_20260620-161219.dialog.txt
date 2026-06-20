@@ -1,0 +1,20 @@
+# Call: 02_reschedule_20260620-161219 (both sides)
+# Source: stereo recording, per-channel transcription (exact speaker labels)
+
+[00:00] AGENT: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with
+[00:00] PATIENT: Hi, no, this is David Chen.
+[00:07] AGENT: Priya? Please tell me your date of birth.
+[00:15] PATIENT: I'm calling to reschedule my appointment.
+[00:20] PATIENT: Sure, it's March 5th, 1979.
+[00:25] AGENT: Please spell your first and last name out for me and confirm your date of birth.
+[00:30] PATIENT: Sure, first name, D-A-V-I-D, last name, C-H-E-N.
+[00:41] PATIENT: Date of birth is March 5th, 1979.
+[00:42] AGENT: Do you want to use a phone number to look up your record?
+[00:48] PATIENT: No, let's stick with my name and date of birth.
+[00:55] AGENT: Please confirm your first name, last name, and date of birth one more time.
+[01:09] AGENT: I have your number as 916-415-4609 and your date of birth as March 5, 1979.
+[01:19] PATIENT: Yes, that's correct.
+[01:20] AGENT: Is that correct?
+[01:29] AGENT: Connecting you to a representative. Please wait.
+[01:29] PATIENT: Oh, wait, hang on, I still need to reschedule my appointment.
+[01:33] AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.

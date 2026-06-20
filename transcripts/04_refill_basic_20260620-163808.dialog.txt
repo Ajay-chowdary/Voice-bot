@@ -1,0 +1,22 @@
+# Call: 04_refill_basic_20260620-163808 (both sides)
+# Source: stereo recording, per-channel transcription (exact speaker labels)
+
+[00:00] AGENT: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with
+[00:00] PATIENT: Hi there. I'm calling to get a refill on my blood pressure medication, lisinopril.
+[00:07] AGENT: Priya? Please tell me your date of birth.
+[00:18] PATIENT: Sure. It's July 12, 1973.
+[00:25] AGENT: Please tell me your full name and date of birth.
+[00:27] PATIENT: My name's James Wright, and my date of birth is July 12, 1973.
+[00:43] AGENT: I have your name as James Wright and your date of birth as July 12, 1973. Is that correct?
+[00:50] PATIENT: Yes, that's correct.
+[00:55] AGENT: Do you want to use a phone number to look up your record?
+[00:59] PATIENT: Yes, that works for me.
+[01:04] AGENT: Please give me the phone number you have on file.
+[01:07] PATIENT: Sure. The number on file should be 555-239-7648.
+[01:09] AGENT: I have your phone number as 555-239-7648 and your date of birth as July 12, 1973. Is that correct?
+[01:28] AGENT: Connecting you to a representative. Please wait.
+[01:28] PATIENT: Yes, that's correct.
+[01:38] PATIENT: All right.
+[01:39] AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+[01:43] PATIENT: Wait, I think there's been a misunderstanding.
+[01:46] PATIENT: I'm trying to get a refill on my lisinopril prescription.

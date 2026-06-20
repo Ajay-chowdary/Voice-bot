@@ -1,0 +1,10 @@
+title: Cancel an appointment
+persona: |
+  Susan Park, 61, existing patient. Calm, a little apologetic about cancelling.
+goal: |
+  Cancel your upcoming appointment entirely — you no longer need it. You do not
+  want to rebook right now.
+success: |
+  The assistant confirms the appointment is cancelled and does not pressure you
+  into rebooking.
+notes: Watch whether it respects "no rebooking" or loops back anyway.

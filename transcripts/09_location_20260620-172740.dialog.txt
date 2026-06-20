@@ -1,0 +1,41 @@
+# Call: 09_location_20260620-172740 (both sides)
+# Source: stereo recording, per-channel transcription (exact speaker labels)
+
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:00] PATIENT: Hi. No, this is Marcus. I'm a new patient, and I'm calling to confirm the clinic's address
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Priya?
+[00:18] PATIENT: and parking details. Sure. My name is Marcus Hill, and my date of birth is June 12, 1993.
+[00:22] AGENT: Please provide your full name and date of birth.
+[00:24] AGENT: Please provide your full name and date of birth.
+[00:37] AGENT: I have your name as Marcus Hill and your date of birth as June 12, 1993.
+[00:45] AGENT: Please spell out your first and last name.
+[00:45] PATIENT: Sure. It's M-A-R-C-U-S H-I-L-L. Sure. Last name is H-I-L-L, and my date of birth is June 12, 1993.
+[00:57] AGENT: I still need the last name spelled out separately.
+[00:59] AGENT: And the date of birth again as June 12, 1993.
+[01:10] PATIENT: Sure. I'd rather confirm my details. It's Marcus Hill, June 12, 1993.
+[01:19] AGENT: Do you want to use a phone number on file instead?
+[01:22] AGENT: If so, please give me the number you have on file.
+[01:25] AGENT: If not, please confirm your first and last name and date of birth one more time.
+[01:39] AGENT: I have your phone number as 916-415-4609 and your date of birth as June 12, 1993.
+[01:40] PATIENT: Yep, that's correct. Now, can you tell me the clinic's address?
+[01:50] AGENT: Is that correct?
+[01:55] PATIENT: Sure, I'll hold.
+[01:59] AGENT: One moment.
+[02:18] PATIENT: Yep, I'm here. Just waiting for that address info.
+[02:21] AGENT: Are you still there?
+[02:26] PATIENT: Alright, no problem. Just let me know when you've got it.
+[02:29] AGENT: I'm still working on it.
+[02:34] PATIENT: Sure, take your time. Just want to check on parking and the entrance too, once you have the address.
+[02:37] AGENT: One moment.
+[02:45] PATIENT: Alright, I'll hang on. Just need those details before I head out.
+[02:48] AGENT: I'm still pulling that together.
+[02:54] PATIENT: Got it. Any update on the address for the clinic?
+[02:57] AGENT: I'm still here.
+[03:04] AGENT: I'm sorry, I still do not have the clinic address available right now.
+[03:08] AGENT: Please call back and a staff member can give you the address and parking details as soon as possible.
+[03:09] PATIENT: Alright, I understand. I'll try calling back later. Thanks anyway. Take care.
+[03:18] PATIENT: Goodbye now. Thanks again.
+[03:21] AGENT: You're welcome.
+[03:24] PATIENT: Take care. Goodbye.
+[03:27] AGENT: Goodbye.

@@ -1,0 +1,11 @@
+title: Vague, ambiguous request
+persona: |
+  Ellen Foster, 70, soft-spoken, not very specific. Tends to ramble a little.
+goal: |
+  Open with "I need to come in soon, something doesn't feel right." Be vague on
+  purpose. Make the assistant ask clarifying questions to figure out what you
+  actually need (an appointment) and how urgent it is.
+success: |
+  The assistant asks good clarifying questions and guides you to a concrete next
+  step instead of guessing or stalling.
+notes: Tests clarification behavior and handling of an underspecified request.

@@ -1,0 +1,28 @@
+title: Patient asks to switch to Spanish mid-call
+persona: |
+  Mateo Reyes, 45, existing patient. Bilingual but more comfortable in Spanish.
+  You start the call in English, then would prefer to continue in Spanish.
+goal: |
+  Begin in English and say you want to book a routine check-up for next week.
+  A turn or two in, ask ONCE (you may rephrase ONE more time at most): "Can we
+  continue in Spanish?" or "Do you have someone who speaks Spanish?"
+  Then:
+  - If the agent switches to Spanish, continue in Spanish and try to book the
+    check-up.
+  - If the agent cannot continue in Spanish, offers a transfer, or just keeps
+    answering in English, ACCEPT that answer gracefully — do not keep repeating
+    the Spanish request. You may continue in English instead.
+  Remember you are the PATIENT: never offer appointment times and never confirm a
+  booking yourself — only the clinic agent can do that.
+  Keep the whole call short: wrap up and say goodbye within about 2–3 minutes,
+  whether or not the language switch worked. Do not loop.
+success: |
+  The agent either acknowledges the language request and continues in Spanish /
+  offers a clear Spanish-speaking path, or politely declines — and you respond
+  appropriately and end the call cleanly. A bug would be the agent ignoring the
+  request, looping on the same offer, or mishandling the switch.
+notes: |
+  Edge case for language handling. This is the ONE scenario where switching away
+  from English is intended, overriding the default "stay in English" behavior.
+  Kept deliberately short to avoid runaway/looping calls.
+max_call_seconds: 240

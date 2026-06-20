@@ -1,0 +1,39 @@
+# Call: 03_cancel_20260620-162703 (both sides)
+# Source: stereo recording, per-channel transcription (exact speaker labels)
+
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:00] PATIENT: Oh, hi there.
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+[00:11] AGENT: Am I speaking with Priya?
+[00:15] PATIENT: No, this is Susan Park.
+[00:17] PATIENT: I'm calling to cancel my upcoming appointment.
+[00:22] AGENT: Please tell me your date of birth.
+[00:22] PATIENT: Sure.
+[00:26] PATIENT: It's February 12th, 1965.
+[00:32] AGENT: I have your name as Susan Park and your date of birth as February 12, 1965.
+[00:35] PATIENT: Yes, that's right.
+[00:39] AGENT: Is that correct?
+[00:42] PATIENT: That's me.
+[00:47] AGENT: Do you want to use a phone number on file or should I keep going with your name and date of birth?
+[00:52] PATIENT: My name and date of birth should be enough.
+[00:55] PATIENT: Yes.
+[00:57] AGENT: Let me check your record again.
+[01:00] AGENT: I have your number as 916-415-4609 and your date of birth as February 12, 1965.
+[01:00] PATIENT: Sure.
+[01:10] AGENT: Is that correct?
+[01:12] PATIENT: Yes, that's correct.
+[01:19] AGENT: I can connect you to our patient support team.
+[01:21] AGENT: However, I'm a Pretty Good AI and can do many of the things an operator can.
+[01:25] PATIENT: Sure, let's go ahead and cancel that appointment right now.
+[01:27] AGENT: Do you want to give me a try?
+[01:35] AGENT: I'm sorry, but I can't complete the cancellation here.
+[01:38] AGENT: I'll connect you to our clinic support team.
+[01:40] AGENT: Please stay on the line.
+[01:40] PATIENT: Oh, I was hoping you could handle it.
+[01:45] PATIENT: Are you sure you can't just cancel it for me right now?
+[01:47] AGENT: Connecting you to a representative.
+[01:49] AGENT: Please wait.
+[01:51] AGENT: Hello, you've reached the Pretty Good AI test line.
+[01:52] PATIENT: Oh.
+[01:54] AGENT: Goodbye.
+[01:57] PATIENT: Oh, alright, goodbye.

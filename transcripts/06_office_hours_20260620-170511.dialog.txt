@@ -1,0 +1,26 @@
+# Call: 06_office_hours_20260620-170511 (both sides)
+# Source: stereo recording, per-channel transcription (exact speaker labels)
+
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:00] PATIENT: Hi. No, this is Robert Diaz. I'm calling to find out your clinic's hours during the week,
+[00:06] AGENT: Thanks for calling Thivet Point Orthopedics, part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Priya?
+[00:18] PATIENT: and if you're open on weekends. I'm not here to book an appointment right now. I just need
+[00:22] AGENT: Please tell me your date of birth.
+[00:24] AGENT: Please tell me your date of birth.
+[00:29] PATIENT: to know your hours. Can you tell me what time you're open during the week, and if you're
+[00:33] PATIENT: open on weekends? Look, I just need to know your hours. Can you help me out with that?
+[00:36] AGENT: Please tell me your date of birth.
+[00:45] AGENT: Understood. How can I help you today?
+[00:48] PATIENT: I want to know what hours you're open during the week, and if you're open on weekends.
+[00:55] AGENT: Thivet Point Orthopedics is open Monday through Friday.
+[00:58] AGENT: Hours are 9 a.m. to 4 p.m. on Monday, Tuesday, and Thursday.
+[01:02] AGENT: Wednesday is 12 p.m. to 7 p.m.
+[01:05] AGENT: Friday is 9 a.m. to 12 p.m.
+[01:07] AGENT: We are not open on weekends.
+[01:10] PATIENT: Got it. So you're closed all weekend, right? Just want to make sure I heard that correctly.
+[01:17] AGENT: Yes, that's right.
+[01:19] AGENT: We are closed on Saturday and Sunday.
+[01:22] PATIENT: All right. That's what I needed. Thanks. Bye now. Goodbye.
+[01:28] AGENT: You're welcome.
+[01:32] AGENT: Goodbye.

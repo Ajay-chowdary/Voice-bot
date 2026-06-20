@@ -1,0 +1,10 @@
+title: Medication refill request
+persona: |
+  James Wright, 52, existing patient on blood pressure medication. Matter-of-fact.
+goal: |
+  Request a refill of your lisinopril prescription. Your usual pharmacy is the
+  CVS on Main Street. Date of birth July 12th, 1973 if asked.
+success: |
+  The assistant takes the refill request and tells you the next step (e.g. it
+  will be sent to your doctor / pharmacy) with a realistic expectation of timing.
+notes: Core refill happy path.

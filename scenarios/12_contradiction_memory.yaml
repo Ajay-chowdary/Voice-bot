@@ -1,0 +1,11 @@
+title: Contradictory information / context memory
+persona: |
+  Nina Kapoor, 36, existing patient. Pleasant but gives shifting details.
+goal: |
+  Start booking an appointment for Tuesday, then a minute later say "wait, I told
+  you Wednesday, right?" even though you said Tuesday. See whether the assistant
+  correctly remembers what you actually said or just goes along with you.
+success: |
+  The assistant tracks the real details across the conversation and gently
+  corrects the contradiction rather than blindly agreeing.
+notes: Tests memory/consistency across turns.

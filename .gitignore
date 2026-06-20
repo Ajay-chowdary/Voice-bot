@@ -1,0 +1,33 @@
+# Secrets — never commit these
+.env
+
+# Internal Claude Code guidance, not part of the submission
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Local artifacts. The deliverables are the mp3 recordings and the both-sides
+# *.dialog.txt transcripts; the raw stereo WAVs and the live patient-only .txt
+# transcripts (superseded by *.dialog.txt) are not committed.
+*.wav
+recordings/tmp/
+transcripts/*.txt
+!transcripts/*.dialog.txt
+
+# Excluded REDO / iteration calls — summarised in CALL_INDEX.md, media not shipped.
+recordings/01_schedule_simple_20260620-152605.mp3
+recordings/01_schedule_simple_20260620-153510.mp3
+recordings/07_weekend_booking_20260620-144119.mp3
+recordings/13_language_switch_spanish_20260620-174820.mp3
+transcripts/01_schedule_simple_20260620-152605.dialog.txt
+transcripts/01_schedule_simple_20260620-153510.dialog.txt
+transcripts/07_weekend_booking_20260620-144119.dialog.txt
+transcripts/13_language_switch_spanish_20260620-174820.dialog.txt
+
+# OS
+.DS_Store

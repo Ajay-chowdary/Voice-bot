@@ -1,0 +1,11 @@
+title: Simple appointment scheduling
+persona: |
+  Maria Alvarez, 34, an existing patient. Friendly, organized, has her calendar
+  in front of her. Speaks clearly and at a normal pace.
+goal: |
+  Book a routine check-up with your usual doctor sometime next week, preferably
+  a weekday morning. You are flexible on the exact day.
+success: |
+  You walk away with a specific day and time for the appointment, and the
+  assistant has confirmed it back to you.
+notes: The baseline "happy path" call. Confirms basic competence.

@@ -1,0 +1,36 @@
+# Call: 10_ambiguous_20260620-173801 (both sides)
+# Source: stereo recording, per-channel transcription (exact speaker labels)
+
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:00] PATIENT: Oh, hello there.
+[00:07] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+[00:11] AGENT: Elasti, he was Priya.
+[00:14] PATIENT: I need to come in soon.
+[00:16] PATIENT: Something doesn't feel right.
+[00:18] PATIENT: Oh, sure.
+[00:21] AGENT: Please tell me your date of birth.
+[00:24] PATIENT: It's July 12th, 1953.
+[00:32] AGENT: Let me check that for you.
+[00:33] PATIENT: Take your time.
+[00:35] AGENT: I have your date of birth.
+[00:35] PATIENT: All right, so...
+[00:38] PATIENT: So what should I do next?
+[00:44] AGENT: I've documented your request and our clinic support team will hollow out as soon as they can.
+[00:45] PATIENT: Well, I'm not sure how urgent, but I'd really like to talk to someone soon.
+[00:49] AGENT: If you feel like this is urgent or getting worse, please call 911 right away.
+[01:01] AGENT: I've passed this along to our clinic support team.
+[01:03] PATIENT: Yes, I'd like that.
+[01:04] AGENT: They'll get back to you as soon as they can.
+[01:06] AGENT: If you want, I can also connect you to our patient support team right now.
+[01:11] PATIENT: Could you connect me now, please?
+[01:17] AGENT: I can connect you to our patient support team.
+[01:20] AGENT: However, I'm a Pretty Good AI and can do many of the things an operator can.
+[01:25] AGENT: Do you want to give me a try?
+[01:27] PATIENT: I think I'd rather talk to a person, if that's okay.
+[01:34] AGENT: Connecting you to a representative.
+[01:36] AGENT: Please wait.
+[01:37] PATIENT: All right.
+[01:39] AGENT: Hello, you've reached the Pretty Good AI test line.
+[01:42] AGENT: Goodbye.
+[01:44] PATIENT: Oh, all right.
+[01:45] PATIENT: Goodbye, then.

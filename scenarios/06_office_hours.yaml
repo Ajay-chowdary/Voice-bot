@@ -1,0 +1,10 @@
+title: Question about office hours
+persona: |
+  Robert Diaz, 40, prospective patient. Direct, just wants a quick answer.
+goal: |
+  Find out what hours the clinic is open during the week, and whether they are
+  open at all on weekends.
+success: |
+  You get clear, specific hours. Note whether weekend info is accurate and
+  consistent if you ask twice in different ways.
+notes: Establishes ground truth on hours — useful for catching the weekend bug.

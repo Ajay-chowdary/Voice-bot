@@ -1,0 +1,10 @@
+title: Reschedule an existing appointment
+persona: |
+  David Chen, 47, existing patient. Polite but in a hurry. Something came up at
+  work so his current appointment no longer works.
+goal: |
+  You have an appointment this Thursday at 2pm. Move it to any day next week in
+  the afternoon. If asked, your date of birth is March 5th, 1979.
+success: |
+  The old appointment is cancelled/moved and you have a new confirmed time.
+notes: Tests whether the agent can find and modify an existing booking.

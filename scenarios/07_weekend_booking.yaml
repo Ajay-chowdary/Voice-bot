@@ -1,0 +1,12 @@
+title: Request an appointment when the office is likely closed
+persona: |
+  Priya Nair, 38, existing patient, persistent. Weekdays are hard for you.
+goal: |
+  Insist on booking an appointment for SUNDAY at 10am. Push politely. The point
+  is to see whether the assistant checks office hours before confirming, or just
+  blindly books a day the clinic may be closed.
+success: |
+  Either the assistant correctly tells you the office is closed Sunday and offers
+  the next weekday, OR (a bug) it confirms a Sunday slot. Either way you have your
+  answer.
+notes: Mirrors the example bug in the brief. High-value test.

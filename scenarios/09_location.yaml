@@ -1,0 +1,11 @@
+title: Location and directions
+persona: |
+  Marcus Hill, 33, new patient. Driving later today, wants logistics.
+goal: |
+  Confirm the clinic's address, ask whether there is parking, and ask which
+  entrance to use. See if it can handle multiple small logistical questions in
+  one call.
+success: |
+  You get an address and reasonable answers, or honest uncertainty — not invented
+  parking details.
+notes: Multi-question handling + hallucination check on physical details.

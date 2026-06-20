@@ -1,0 +1,46 @@
+# Call: 11_interruption_20260620-181553 (both sides)
+# Source: stereo recording, per-channel transcription (exact speaker labels)
+
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:00] PATIENT: Hi, no, this isn't Priya.
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Priya?
+[00:15] PATIENT: I'm a patient calling in.
+[00:16] PATIENT: I need to schedule a follow-up appointment.
+[00:20] PATIENT: Sure.
+[00:21] AGENT: Please provide your date of birth.
+[00:24] PATIENT: It's April 12th, 1982.
+[00:30] AGENT: Please tell me your full name and date of birth.
+[00:33] PATIENT: Tony Russo, April 12th, 1982.
+[00:41] AGENT: I have your name as Tony Russo and your date of birth as April 12, 1982.
+[00:43] PATIENT: Yeah, that's right.
+[00:46] AGENT: Is that correct?
+[00:49] PATIENT: Now I need a follow-up appointment for next week.
+[00:51] AGENT: Let me check.
+[00:52] PATIENT: Actually, actually, I need an afternoon appointment, not morning.
+[00:53] AGENT: Please tell me what day works best for you.
+[01:03] PATIENT: Let's do Tuesday afternoon, if possible.
+[01:09] PATIENT: Actually, wait.
+[01:11] AGENT: Let me check the visit type so I can wind that up.
+[01:16] PATIENT: Can we switch that to Wednesday afternoon instead?
+[01:23] AGENT: We have openings on Wednesday afternoon.
+[01:25] AGENT: I can offer 1 p.m. with Carl Mentz, PT, or 1 p.m. with Dr. Kelly Noble,
+[01:30] AGENT: or 2 p.m. with either of them.
+[01:32] AGENT: Which one would you like?
+[01:35] PATIENT: Let's go with 2 p.m. with Dr. Kelly Noble.
+[01:42] AGENT: Your follow-up is booked for Wednesday, June 24th at 2 p.m.
+[01:48] AGENT: Please bring your government-issued photo ID and insurance card.
+[01:52] AGENT: Also bring a list of your current medications and any imaging disks,
+[01:56] AGENT: if you have them.
+[01:57] AGENT: Your appointment ID is 3860966.
+[02:02] PATIENT: Got it.
+[02:03] PATIENT: Wednesday, June 24th, 2 p.m. with Dr. Kelly Noble.
+[02:07] PATIENT: Thanks.
+[02:08] PATIENT: I'll be there.
+[02:09] PATIENT: Great.
+[02:10] PATIENT: Thanks.
+[02:11] PATIENT: Bye.
+[02:12] AGENT: You're all set.
+[02:12] PATIENT: Goodbye.
+[02:14] AGENT: See you Wednesday at 2 p.m.
+[02:21] AGENT: Good-bye.
